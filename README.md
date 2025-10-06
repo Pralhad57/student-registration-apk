@@ -1,4 +1,4 @@
-Project Summary: Student Registration Application
+**Project Summary**: Student Registration Application
 The Student Registration Application is a backend-based project developed to perform basic CRUD (Create, Read, Update, Delete) operations on student data. The application allows adding new student details, viewing all records, updating information, and deleting entries directly through backend logic or API endpoints.
 
 Key Features:
